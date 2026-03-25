@@ -1,0 +1,17 @@
+# Firebase App Hosting — 백엔드(Cloud Run) 및 빌드/런타임 설정
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  minInstances: 0
+  # maxInstances: 100
+  # concurrency: 80
+  # cpu: 1
+  # memoryMiB: 512
+
+# 필요 시 배포 URL 등을 NEXT_PUBLIC_ 변수로 노출할 수 있습니다.
+# env:
+#   - variable: NEXT_PUBLIC_SITE_URL
+#     value: https://YOUR_BACKEND_ID--YOUR_PROJECT_ID.us-central1.hosted.app
+#     availability:
+#       - BUILD
+#       - RUNTIME
